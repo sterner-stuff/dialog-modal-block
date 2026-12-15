@@ -16,7 +16,7 @@ import { InnerBlocks, useBlockProps } from '@wordpress/block-editor';
  * @return {Element} Element to render.
  */
 
-import { Dashicon } from '@wordpress/components';
+import { Icon, close } from '@wordpress/icons';
 
 export default function save( { attributes }) {
 	const { selector, includeCloseButton } = attributes;
@@ -43,7 +43,7 @@ export default function save( { attributes }) {
 				{ includeCloseButton && (
 				<form className="wp-block-sterner-stuff-dialog-modal-block--close" method="dialog">
 					<button>
-						<Dashicon icon="no-alt" />
+						<Icon icon={close} />
 					</button>
 				</form>
 				) }

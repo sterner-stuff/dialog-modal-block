@@ -1,6 +1,6 @@
 {
 	"name": "dialog-modal-block",
-	"version": "1.0.2",
+	"version": "2.0.0",
 	"description": "Use blocks to create a modal or popup that uses the native and accessible HTML `dialog` element.",
 	"author": "Sterner Stuff",
 	"license": "GPL-2.0-or-later",
@@ -17,9 +17,10 @@
 	"dependencies": {
 		"@wordpress/block-editor": "latest",
 		"@wordpress/blocks": "latest",
-		"@wordpress/i18n": "latest"
+		"@wordpress/i18n": "latest",
+		"@wordpress/icons": "^21.1.0"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^34.2.0"
+		"@wordpress/scripts": "^37.0.0"
 	}
 }
