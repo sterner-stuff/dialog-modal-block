@@ -29,7 +29,7 @@ It also includes a close button by default.
 
 I'll leave you to read about accessibility as it pertains to the native HTML `dialog` element. [This seems like a good start.](https://jaredcunha.com/blog/html-dialog-getting-accessibility-and-ux-right).
 
-One consideration is that the triggering element should be a `button`, not an `a` tag. Frustratingly, [despite advocacy from the a11y community](https://github.com/WordPress/gutenberg/issues/63534), a UI has not been built to take advantage of [native block editor support for using a `button` element](https://github.com/WordPress/gutenberg/pull/54206). You can manually adjust the markup to fix this. Some block libraries, like Ollie's, add a control for this. This plugin may eventually introduce one.
+One consideration is that the triggering element should be a `button`, not an `a` tag. In the Advanced settings for the Button block, you can find a toggle for this. [Background and screenshots here.](https://github.com/WordPress/gutenberg/pull/70139)
 
 = How do I reuse popups? =
 
